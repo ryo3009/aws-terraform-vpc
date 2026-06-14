@@ -1,0 +1,6 @@
+terraform.tfvars
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl   # optional — many teams commit this on purpose
+crash.log
